@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AzureStorage/AzureStorage.csproj" />
+  <Project Path="Consoleapp.Consumer/Consoleapp.Consumer.csproj" />
+</Solution>
